@@ -1,0 +1,28 @@
+# API测试数据
+users:
+  create:
+    name: "主公"
+    email: "zhugong@test.com"
+    body: "测试用户创建"
+  update:
+    name: "主公更新"
+    email: "zhugong_new@test.com"
+
+auth:
+  login:
+    username: "testuser"
+    password: "testpass123"
+
+# UI测试数据
+ui:
+  saucedemo:
+    url: "https://www.saucedemo.com"
+    username: "standard_user"
+    password: "secret_sauce"
+    products:
+      - "Sauce Labs Backpack"
+      - "Sauce Labs Bike Light"
+    checkout:
+      first_name: "主公"
+      last_name: "胡"
+      postal_code: "430000"
